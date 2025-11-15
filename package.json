@@ -1,0 +1,16 @@
+{
+  "name": "cars",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "dev":"npx json-server db.json",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "json-server": "^0.17.1"
+  }
+}
